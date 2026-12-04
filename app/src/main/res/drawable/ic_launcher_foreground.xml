@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Wave -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M24,40 C40,24 68,24 84,40" />
+    <!-- Middle Wave -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E676"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M34,50 C44,40 64,40 74,50" />
+    <!-- Inner Wave -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD600"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M44,60 C49,55 59,55 64,60" />
+    <!-- Center Transmitter Dot -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,72m-6,0a6,6 0 1,1 12,0a6,6 0 1,1 -12,0" />
+</vector>

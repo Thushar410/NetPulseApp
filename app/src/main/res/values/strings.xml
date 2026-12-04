@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetPulse SNR</string>
+    <string name="developer_name">Thushar K H</string>
+    <string name="developer_qualification">BCA with AI, Big Data Analysis and Cyber Security</string>
+    <string name="developer_instagram">@_7hushar_</string>
+    <string name="developer_email">thushar2132l@gmail.com</string>
+    <string name="developer_tagline">Developed by Thushar K H</string>
+    <string name="developer_credit">Designed and Engineered by Thushar K H (BCA AI, Big Data &amp; Cyber Security)</string>
+    <string name="app_description">Real-time SNR Sweet-Spot Finder, Internet Speed Tester &amp; Crowd Network Booster</string>
+</resources>
