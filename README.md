@@ -94,3 +94,8 @@ NetPulse SNR is a high-performance Android utility app engineered to solve the m
 5. Android Studio will automatically sync the Gradle configuration.
 6. Connect your Android phone via USB (with Developer Options & USB Debugging enabled) or start an Android Emulator.
 7. Click the green **Run ▶** button to install and launch **NetPulse SNR**!
+
+---
+
+## 📱 Pre-built Android APK
+- Download and install **`Net_Pulse_1.apk`** directly from the root of this repository (Android 8.0+ / API 26+).
